@@ -1,0 +1,3 @@
+# Local state — branch + PR url from the most recent run. Used by the
+# next run's cleanup step. Never commit.
+.last-run
